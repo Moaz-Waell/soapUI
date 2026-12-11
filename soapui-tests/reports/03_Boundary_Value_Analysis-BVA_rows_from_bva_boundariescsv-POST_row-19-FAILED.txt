@@ -1,0 +1,41 @@
+Status: FAILED
+Time Taken: 2
+Size: 110
+Timestamp: Fri Dec 11 18:15:51 EET 2026
+TestStep: POST row
+
+----------------- Messages ------------------------------
+[Row matches expected result] BVA20 overload edge gpa 3.00 with 19 credits: expected HTTP 201 but got 422. Response was {"status":"REJECTED","rule":"R5","reason":"Overload (19 to 21 credit hours) requires a GPA of 3.00 or higher"}. Expression: (actualStatus == expectedStatus). Values: actualStatus = 422, expectedStatus = 201
+
+----------------- Properties ------------------------------
+HTTP Version: HTTP/1.1
+Endpoint: http://localhost:8080
+Method: POST
+StatusCode: 422
+URL: http://localhost:8080/api/enrollments
+
+---------------- Request ---------------------------
+Connection: [Keep-Alive]
+User-Agent: [Apache-HttpClient/4.5.5 (Java/17.0.12)]
+Host: [localhost:8080]
+Accept-Encoding: [gzip,deflate]
+Content-Length: [81]
+Content-Type: [application/json]
+
+POST http://localhost:8080/api/enrollments HTTP/1.1
+Accept-Encoding: gzip,deflate
+Content-Type: application/json
+Content-Length: 81
+Host: localhost:8080
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.5 (Java/17.0.12)
+
+{"studentId":"20240020","semester":"T35821940657500","gpa":3.00,"creditHours":19}
+
+---------------- Response --------------------------
+Content-type: [application/json]
+Content-length: [110]
+#status#: [HTTP/1.1 422 ]
+Date: [Fri, 11 Dec 2026 16:15:51 GMT]
+
+{"status":"REJECTED","rule":"R5","reason":"Overload (19 to 21 credit hours) requires a GPA of 3.00 or higher"}

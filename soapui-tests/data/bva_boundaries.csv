@@ -1,0 +1,23 @@
+label,studentId,gpa,creditHours,expectedStatus,expectedResult
+BVA01 credits 2 (just below min),20240001,3.50,2,400,ERROR
+BVA02 credits 3 (min),20240002,3.50,3,201,APPROVED
+BVA03 credits 4 (just above min),20240003,3.50,4,201,APPROVED
+BVA04 credits 12 (end of low band),20240004,3.50,12,201,APPROVED
+BVA05 credits 13 (start of normal band),20240005,3.50,13,201,APPROVED
+BVA06 credits 18 (end of normal band),20240006,3.50,18,201,APPROVED
+BVA07 credits 19 (start of overload),20240007,3.50,19,201,APPROVED
+BVA08 credits 20 (just below max),20240008,3.50,20,201,APPROVED
+BVA09 credits 21 (max),20240009,3.50,21,201,APPROVED
+BVA10 credits 22 (just above max),20240010,3.50,22,400,ERROR
+BVA11 gpa -0.01 (just below min),20240011,-0.01,12,400,ERROR
+BVA12 gpa 0.00 (min),20240012,0.00,12,201,APPROVED
+BVA13 gpa 4.00 (max),20240013,4.00,12,201,APPROVED
+BVA14 gpa 4.01 (just above max),20240014,4.01,12,400,ERROR
+BVA15 probation edge gpa 1.99 with 12 credits,20240015,1.99,12,201,APPROVED
+BVA16 probation edge gpa 1.99 with 13 credits,20240016,1.99,13,422,REJECTED
+BVA17 probation edge gpa 2.00 with 13 credits,20240017,2.00,13,201,APPROVED
+BVA18 overload edge gpa 2.99 with 19 credits,20240018,2.99,19,422,REJECTED
+BVA19 overload edge gpa 3.00 with 18 credits,20240019,3.00,18,201,APPROVED
+BVA20 overload edge gpa 3.00 with 19 credits,20240020,3.00,19,201,APPROVED
+BVA21 merit edge gpa 3.49 (no discount),20240021,3.49,12,201,APPROVED
+BVA22 merit edge gpa 3.50 (20 percent discount),20240022,3.50,12,201,APPROVED

@@ -1,0 +1,1043 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:soapui-project id="e806877c-230b-496c-b63a-92894e4c4825" activeEnvironment="Default" name="Campus Enrollment API Tests" resourceRoot="" soapui-version="5.10.1" abortOnError="false" runType="SEQUENTIAL" xmlns:con="http://eviware.com/soapui/config">
+  <con:settings/>
+  <con:interface xsi:type="con:RestService" id="2fc38264-69d0-49d8-b966-33ac4a83da6b" wadlVersion="http://wadl.dev.java.net/2009/02" name="Campus Enrollment API" type="rest" basePath="" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <con:settings/>
+    <con:definitionCache type="TEXT" rootPart=""/>
+    <con:endpoints>
+      <con:endpoint>http://localhost:8080</con:endpoint>
+    </con:endpoints>
+    <con:resource name="Health" path="/health" id="eff310cb-33b0-448d-b390-7e08a6025c66">
+      <con:settings/>
+      <con:parameters/>
+      <con:method name="GET health" id="9466b053-2fbb-438c-b45f-ae8e9ed1d6eb" method="GET">
+        <con:settings/>
+        <con:parameters/>
+        <con:request name="Try it" id="507f14d7-cf32-493e-9dd0-e744e1f0ceea" mediaType="application/json" postQueryString="false">
+          <con:settings>
+            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+          </con:settings>
+          <con:endpoint>http://localhost:8080</con:endpoint>
+          <con:request/>
+          <con:credentials>
+            <con:authType>No Authorization</con:authType>
+          </con:credentials>
+          <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+          <con:jmsPropertyConfig/>
+          <con:parameters/>
+        </con:request>
+      </con:method>
+    </con:resource>
+    <con:resource name="Enrollments" path="/api/enrollments" id="b55da1b9-fccd-4815-8476-424118f3927d">
+      <con:settings/>
+      <con:parameters/>
+      <con:method name="POST enrollment" id="b4d09cb4-7da3-4017-8193-946d72e4f4fc" method="POST">
+        <con:settings/>
+        <con:parameters/>
+        <con:representation type="REQUEST">
+          <con:mediaType>application/json</con:mediaType>
+          <con:params/>
+        </con:representation>
+        <con:request name="Try it" id="e1b9ea12-ab7b-480d-b0b4-e9f402ab93ef" mediaType="application/json" postQueryString="false">
+          <con:settings>
+            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+          </con:settings>
+          <con:endpoint>http://localhost:8080</con:endpoint>
+          <con:request>{"studentId":"20231234","semester":"FALL2026","gpa":3.6,"creditHours":15}</con:request>
+          <con:credentials>
+            <con:authType>No Authorization</con:authType>
+          </con:credentials>
+          <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+          <con:jmsPropertyConfig/>
+          <con:parameters/>
+        </con:request>
+      </con:method>
+      <con:method name="GET list" id="bbfe6c15-f9ed-4c00-9481-60054e48dbd5" method="GET">
+        <con:settings/>
+        <con:parameters/>
+        <con:request name="Try it" id="a913f8d9-a07b-4dc0-9e45-c055296e54e5" mediaType="application/json" postQueryString="false">
+          <con:settings>
+            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+          </con:settings>
+          <con:endpoint>http://localhost:8080</con:endpoint>
+          <con:request/>
+          <con:credentials>
+            <con:authType>No Authorization</con:authType>
+          </con:credentials>
+          <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+          <con:jmsPropertyConfig/>
+          <con:parameters/>
+        </con:request>
+      </con:method>
+    </con:resource>
+    <con:resource name="Enrollment by id" path="/api/enrollments/{id}" id="d609e3f0-f619-4d2a-9dc7-53b145671550">
+      <con:settings/>
+      <con:parameters>
+        <con:parameter required="true">
+          <con:name>id</con:name>
+          <con:value>1</con:value>
+          <con:style>TEMPLATE</con:style>
+          <con:default>1</con:default>
+        </con:parameter>
+      </con:parameters>
+      <con:method name="GET by id" id="f2836c51-27bc-4703-a36b-2a8699379268" method="GET">
+        <con:settings/>
+        <con:parameters/>
+        <con:request name="Try it" id="4242276b-3c2e-40aa-be3c-171720a5bcdc" mediaType="application/json" postQueryString="false">
+          <con:settings>
+            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+          </con:settings>
+          <con:endpoint>http://localhost:8080</con:endpoint>
+          <con:request/>
+          <con:credentials>
+            <con:authType>No Authorization</con:authType>
+          </con:credentials>
+          <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+          <con:jmsPropertyConfig/>
+          <con:parameters>
+            <entry key="id" value="1" xmlns="http://eviware.com/soapui/config"/>
+          </con:parameters>
+          <con:parameterOrder>
+            <con:entry>id</con:entry>
+          </con:parameterOrder>
+        </con:request>
+      </con:method>
+      <con:method name="DELETE by id" id="716eeead-ca60-4c94-bf4f-0738ec95a79f" method="DELETE">
+        <con:settings/>
+        <con:parameters/>
+        <con:request name="Try it" id="d0445483-1db3-4d33-9cb3-7ea9d342aa71" mediaType="application/json" postQueryString="false">
+          <con:settings>
+            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+          </con:settings>
+          <con:endpoint>http://localhost:8080</con:endpoint>
+          <con:request/>
+          <con:credentials>
+            <con:authType>No Authorization</con:authType>
+          </con:credentials>
+          <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+          <con:jmsPropertyConfig/>
+          <con:parameters>
+            <entry key="id" value="1" xmlns="http://eviware.com/soapui/config"/>
+          </con:parameters>
+          <con:parameterOrder>
+            <con:entry>id</con:entry>
+          </con:parameterOrder>
+        </con:request>
+      </con:method>
+    </con:resource>
+  </con:interface>
+  <con:testSuite id="61016a46-6d14-496b-8f47-2296e48aae23" name="01 Smoke">
+    <con:settings/>
+    <con:runType>SEQUENTIAL</con:runType>
+    <con:testCase id="f049d4a0-d517-471a-8dc7-3479d9c3da09" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="Health check says UP" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="restrequest" name="GET health" id="1a7ca777-4c45-42a6-b127-bca06528bddc">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/health" methodName="GET health" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="GET health" id="3d2abde7-31f4-4721-904b-a02046f1bae6" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request/>
+            <con:assertion type="Valid HTTP Status Codes" id="f82bc93e-7c35-4698-a7fa-76523f7d2b87" name="HTTP status is 200">
+              <con:configuration>
+                <codes>200</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="Simple Contains" id="86f0c0f0-4051-4105-b3ee-a021155c8f3f" name="Contains UP">
+              <con:configuration>
+                <token>UP</token>
+                <ignoreCase>false</ignoreCase>
+                <useRegEx>false</useRegEx>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="Response SLA Assertion" id="8645a922-167a-41e4-b90c-0605cc83e5a0" name="Responds within 1000 ms">
+              <con:configuration>
+                <SLA>1000</SLA>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+    </con:testCase>
+    <con:testCase id="3b807360-96d8-4b7b-b352-6c104bfd592c" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="Valid enrollment gets approved with correct tuition" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="restrequest" name="POST valid enrollment" id="0b3556b0-4e7b-4189-ac2b-ba7bd460edba">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST valid enrollment" id="aabb9735-5891-48e3-980b-71dbf8029b54" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20230100","semester":"T${=System.nanoTime()}","gpa":3.6,"creditHours":15}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="7e187172-392e-477c-a4fe-b89b13e5911a" name="HTTP status is 201">
+              <con:configuration>
+                <codes>201</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="5faa6192-6b91-45fc-aff4-829e3521ed5a" name="$.status is APPROVED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>APPROVED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="341caad2-5679-4e09-931e-1eeccd532fc6" name="$.totalTuition is 18000">
+              <con:configuration>
+                <path>$.totalTuition</path>
+                <content>18000</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="GroovyScriptAssertion" id="7a592fd2-8750-47f3-9bee-27b90fdbb854" name="Tuition math is correct">
+              <con:configuration>
+                <scriptText>// Recalculate the tuition ourselves and compare with what the API returned
+def json = new groovy.json.JsonSlurper().parseText(messageExchange.responseContent)
+def expectedBase = json.creditHours * 1500
+def expectedDiscount = json.gpa >= 3.5 ? expectedBase * 20 / 100 : 0
+assert json.baseTuition == expectedBase : "baseTuition should be ${expectedBase} but was ${json.baseTuition}"
+assert json.meritDiscount == expectedDiscount : "meritDiscount should be ${expectedDiscount} but was ${json.meritDiscount}"
+assert json.totalTuition == json.baseTuition - json.meritDiscount : "totalTuition should equal base minus discount"</scriptText>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+    </con:testCase>
+    <con:properties/>
+  </con:testSuite>
+  <con:testSuite id="d52754ed-e419-47f4-962f-390e5f14ffae" name="02 Equivalence Partitioning">
+    <con:settings/>
+    <con:runType>SEQUENTIAL</con:runType>
+    <con:testCase id="0a2547de-1f75-4a9c-8d0c-30955afa4516" failOnError="false" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="EP rows from ep_partitions.csv" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="groovy" name="Start at row 1" id="e1bb3e12-5542-47dd-b13f-5f6426f3ab7e">
+        <con:settings/>
+        <con:config>
+          <script>// Start every run from the first CSV row
+testRunner.testCase.setPropertyValue("rowIndex", "0")</script>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="groovy" name="Read next CSV row" id="a237091c-8b2e-4448-b968-666e32fd58e8">
+        <con:settings/>
+        <con:config>
+          <script>// 1. Find the CSV file. It lives in the "data" folder next to the project XML file
+def tc = testRunner.testCase
+def projectFolder = new File(tc.testSuite.project.path).absoluteFile.parentFile
+def csvFile = new File(projectFolder, "data/" + tc.getPropertyValue("dataFile"))
+
+// 2. Read all lines, skip empty lines and the header line
+def rows = csvFile.readLines().findAll { it.trim() }.drop(1)
+
+// 3. Pick the current row and split it into columns
+int i = tc.getPropertyValue("rowIndex") as int
+def cols = rows[i].split(",", -1)*.trim()
+
+// 4. Copy each column into a TestCase property so the request can use it
+def names = ["label", "studentId", "gpa", "creditHours", "expectedStatus", "expectedResult"]
+names.eachWithIndex { name, k -> tc.setPropertyValue(name, cols[k]) }
+tc.setPropertyValue("rowCount", rows.size().toString())
+log.info "Row ${i + 1} of ${rows.size()}: ${cols[0]}"</script>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="restrequest" name="POST row" id="50af8268-ed1c-48fd-a9b0-6bb995d79235">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST row" id="ec61b0f0-76d3-4fd6-be8c-4faadd2ee468" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"${#TestCase#studentId}","semester":"T${=System.nanoTime()}","gpa":${#TestCase#gpa},"creditHours":${#TestCase#creditHours}}</con:request>
+            <con:assertion type="GroovyScriptAssertion" id="82144562-61c4-4f02-8c43-30e9e0258815" name="Row matches expected result">
+              <con:configuration>
+                <scriptText>// Compare what the API answered with what the CSV row expected
+def label          = context.expand('${#TestCase#label}')
+def expectedStatus = context.expand('${#TestCase#expectedStatus}') as int
+def expectedResult = context.expand('${#TestCase#expectedResult}')
+def actualStatus   = messageExchange.responseStatusCode
+def json           = new groovy.json.JsonSlurper().parseText(messageExchange.responseContent)
+assert actualStatus == expectedStatus : "${label}: expected HTTP ${expectedStatus} but got ${actualStatus}. Response was ${messageExchange.responseContent}"
+assert json.status == expectedResult : "${label}: expected status ${expectedResult} but got ${json.status}"</scriptText>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="groovy" name="Next row or finish" id="0162b22e-d7c0-435b-9817-604195c28f25">
+        <con:settings/>
+        <con:config>
+          <script>// If there are rows left, move to the next one and jump back to the reader step
+def tc = testRunner.testCase
+int i = tc.getPropertyValue("rowIndex") as int
+int total = tc.getPropertyValue("rowCount") as int
+if (i + 1 &lt; total) {
+    tc.setPropertyValue("rowIndex", (i + 1).toString())
+    testRunner.gotoStepByName("Read next CSV row")
+} else {
+    log.info "All ${total} rows done"
+}</script>
+        </con:config>
+      </con:testStep>
+      <con:properties>
+        <con:property>
+          <con:name>dataFile</con:name>
+          <con:value>ep_partitions.csv</con:value>
+        </con:property>
+        <con:property>
+          <con:name>rowIndex</con:name>
+          <con:value>0</con:value>
+        </con:property>
+        <con:property>
+          <con:name>rowCount</con:name>
+          <con:value>0</con:value>
+        </con:property>
+        <con:property>
+          <con:name>label</con:name>
+          <con:value/>
+        </con:property>
+        <con:property>
+          <con:name>studentId</con:name>
+          <con:value/>
+        </con:property>
+        <con:property>
+          <con:name>gpa</con:name>
+          <con:value/>
+        </con:property>
+        <con:property>
+          <con:name>creditHours</con:name>
+          <con:value/>
+        </con:property>
+        <con:property>
+          <con:name>expectedStatus</con:name>
+          <con:value/>
+        </con:property>
+        <con:property>
+          <con:name>expectedResult</con:name>
+          <con:value/>
+        </con:property>
+      </con:properties>
+    </con:testCase>
+    <con:properties/>
+  </con:testSuite>
+  <con:testSuite id="161dfe08-1061-41f4-8d5d-e1d34b6c48a9" name="03 Boundary Value Analysis">
+    <con:settings/>
+    <con:runType>SEQUENTIAL</con:runType>
+    <con:testCase id="06bda039-a081-4f5b-bb6b-4d6ac6b3e035" failOnError="false" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="BVA rows from bva_boundaries.csv" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="groovy" name="Start at row 1" id="78dc3439-50e6-40dc-a471-eea76811938b">
+        <con:settings/>
+        <con:config>
+          <script>// Start every run from the first CSV row
+testRunner.testCase.setPropertyValue("rowIndex", "0")</script>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="groovy" name="Read next CSV row" id="1401425b-5570-4bc8-bdc3-9128fad4495b">
+        <con:settings/>
+        <con:config>
+          <script>// 1. Find the CSV file. It lives in the "data" folder next to the project XML file
+def tc = testRunner.testCase
+def projectFolder = new File(tc.testSuite.project.path).absoluteFile.parentFile
+def csvFile = new File(projectFolder, "data/" + tc.getPropertyValue("dataFile"))
+
+// 2. Read all lines, skip empty lines and the header line
+def rows = csvFile.readLines().findAll { it.trim() }.drop(1)
+
+// 3. Pick the current row and split it into columns
+int i = tc.getPropertyValue("rowIndex") as int
+def cols = rows[i].split(",", -1)*.trim()
+
+// 4. Copy each column into a TestCase property so the request can use it
+def names = ["label", "studentId", "gpa", "creditHours", "expectedStatus", "expectedResult"]
+names.eachWithIndex { name, k -> tc.setPropertyValue(name, cols[k]) }
+tc.setPropertyValue("rowCount", rows.size().toString())
+log.info "Row ${i + 1} of ${rows.size()}: ${cols[0]}"</script>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="restrequest" name="POST row" id="f24c6727-14ee-4d35-b264-4a89a5c987a6">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST row" id="729aa1d8-a1aa-4daa-8206-4c2dc9d9a35f" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"${#TestCase#studentId}","semester":"T${=System.nanoTime()}","gpa":${#TestCase#gpa},"creditHours":${#TestCase#creditHours}}</con:request>
+            <con:assertion type="GroovyScriptAssertion" id="075ec27a-4b76-4d55-a495-f426a74e9f6b" name="Row matches expected result">
+              <con:configuration>
+                <scriptText>// Compare what the API answered with what the CSV row expected
+def label          = context.expand('${#TestCase#label}')
+def expectedStatus = context.expand('${#TestCase#expectedStatus}') as int
+def expectedResult = context.expand('${#TestCase#expectedResult}')
+def actualStatus   = messageExchange.responseStatusCode
+def json           = new groovy.json.JsonSlurper().parseText(messageExchange.responseContent)
+assert actualStatus == expectedStatus : "${label}: expected HTTP ${expectedStatus} but got ${actualStatus}. Response was ${messageExchange.responseContent}"
+assert json.status == expectedResult : "${label}: expected status ${expectedResult} but got ${json.status}"</scriptText>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="groovy" name="Next row or finish" id="ac4e48b8-59b5-4844-9e38-dd1e54f0cb54">
+        <con:settings/>
+        <con:config>
+          <script>// If there are rows left, move to the next one and jump back to the reader step
+def tc = testRunner.testCase
+int i = tc.getPropertyValue("rowIndex") as int
+int total = tc.getPropertyValue("rowCount") as int
+if (i + 1 &lt; total) {
+    tc.setPropertyValue("rowIndex", (i + 1).toString())
+    testRunner.gotoStepByName("Read next CSV row")
+} else {
+    log.info "All ${total} rows done"
+}</script>
+        </con:config>
+      </con:testStep>
+      <con:properties>
+        <con:property>
+          <con:name>dataFile</con:name>
+          <con:value>bva_boundaries.csv</con:value>
+        </con:property>
+        <con:property>
+          <con:name>rowIndex</con:name>
+          <con:value>0</con:value>
+        </con:property>
+        <con:property>
+          <con:name>rowCount</con:name>
+          <con:value>0</con:value>
+        </con:property>
+        <con:property>
+          <con:name>label</con:name>
+          <con:value/>
+        </con:property>
+        <con:property>
+          <con:name>studentId</con:name>
+          <con:value/>
+        </con:property>
+        <con:property>
+          <con:name>gpa</con:name>
+          <con:value/>
+        </con:property>
+        <con:property>
+          <con:name>creditHours</con:name>
+          <con:value/>
+        </con:property>
+        <con:property>
+          <con:name>expectedStatus</con:name>
+          <con:value/>
+        </con:property>
+        <con:property>
+          <con:name>expectedResult</con:name>
+          <con:value/>
+        </con:property>
+      </con:properties>
+    </con:testCase>
+    <con:properties/>
+  </con:testSuite>
+  <con:testSuite id="614600d5-51fc-4872-83d4-027a02bc97e8" name="04 Decision Table">
+    <con:settings/>
+    <con:runType>SEQUENTIAL</con:runType>
+    <con:testCase id="c31acb33-dde3-4b7e-b684-3d1af69dcf4d" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="DT1 probation + 3 to 12 credits" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="restrequest" name="POST DT1" id="86d05408-3d5f-4d97-b28d-fc35248bf2d2">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST DT1" id="f6550a13-2761-4fff-a6d4-c3f6a0be3aeb" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20250001","semester":"T${=System.nanoTime()}","gpa":1.50,"creditHours":9}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="f6f7eede-ab14-4cb5-8fe0-a313d2810c1f" name="HTTP status is 201">
+              <con:configuration>
+                <codes>201</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="488afaf4-df25-4775-bd14-58fa09709d26" name="$.status is APPROVED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>APPROVED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+    </con:testCase>
+    <con:testCase id="225f35ec-4c9b-46bd-86fd-c26f9d72719a" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="DT2 probation + 13 to 18 credits" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="restrequest" name="POST DT2" id="6de31069-8c1c-4687-9698-4f15155a26c6">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST DT2" id="c61202d8-7be5-431e-bbba-5934fda0c610" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20250002","semester":"T${=System.nanoTime()}","gpa":1.50,"creditHours":15}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="3fd61e25-80d8-4668-bf0d-cb7ce908903b" name="HTTP status is 422">
+              <con:configuration>
+                <codes>422</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="bd3daaf4-dbad-4426-ba06-741dfca6b193" name="$.status is REJECTED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>REJECTED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="d2d6b2d1-96a4-4282-8276-9c7bdc5f4a29" name="$.rule is R4">
+              <con:configuration>
+                <path>$.rule</path>
+                <content>R4</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+    </con:testCase>
+    <con:testCase id="e90638bf-e95d-4f45-973a-e5069831f2fc" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="DT3 probation + 19 to 21 credits" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="restrequest" name="POST DT3" id="7761b71a-6dac-4619-8754-42784606f4b3">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST DT3" id="c4aa2496-6918-49c2-9f24-29719e9aa059" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20250003","semester":"T${=System.nanoTime()}","gpa":1.50,"creditHours":20}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="347ce4f5-033a-464d-a5d7-cddaa3414110" name="HTTP status is 422">
+              <con:configuration>
+                <codes>422</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="99231af6-25e2-43d6-90fb-763ea444335e" name="$.status is REJECTED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>REJECTED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="c5e1cc99-9d98-4b17-bed1-e5cccd031fdd" name="$.rule is R4">
+              <con:configuration>
+                <path>$.rule</path>
+                <content>R4</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+    </con:testCase>
+    <con:testCase id="2cd9d763-d2bd-4477-a880-5ba93745ab9c" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="DT4 good GPA + 3 to 12 credits" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="restrequest" name="POST DT4" id="1c1ec7ac-4b2f-48cb-8a31-3918630abc14">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST DT4" id="8253575d-b723-411d-9ccb-1ab06f408ddd" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20250004","semester":"T${=System.nanoTime()}","gpa":2.50,"creditHours":9}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="baf8f9be-856a-4def-a4e0-f74789c9bc88" name="HTTP status is 201">
+              <con:configuration>
+                <codes>201</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="68670e8e-ea0e-4e94-8ba8-5e471a50b1c8" name="$.status is APPROVED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>APPROVED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+    </con:testCase>
+    <con:testCase id="7016534b-1391-4fd0-a4e5-254d506e9374" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="DT5 good GPA + 13 to 18 credits" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="restrequest" name="POST DT5" id="50691a20-0b85-4036-be07-3e9fe8b6ed95">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST DT5" id="670ec553-c329-47bb-8817-84abff0e3d35" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20250005","semester":"T${=System.nanoTime()}","gpa":2.50,"creditHours":15}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="e33abfa4-044b-452c-b6eb-9502d4a13c55" name="HTTP status is 201">
+              <con:configuration>
+                <codes>201</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="3bb9d95e-e577-4eda-88e5-dc3c6f728ae8" name="$.status is APPROVED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>APPROVED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+    </con:testCase>
+    <con:testCase id="57e93b80-c843-4fb8-93c9-1e05b28f504b" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="DT6 good GPA + 19 to 21 credits" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="restrequest" name="POST DT6" id="870e5c19-0205-44db-bff7-c44cb6d566b7">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST DT6" id="9dddc476-5fe9-49bb-9a05-ff97d5d44c9a" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20250006","semester":"T${=System.nanoTime()}","gpa":2.50,"creditHours":20}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="2a31fe39-4475-41f0-b5c7-bd48f1b40cb7" name="HTTP status is 422">
+              <con:configuration>
+                <codes>422</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="552d7637-c909-4a9a-b850-a2e79990b661" name="$.status is REJECTED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>REJECTED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="8be6224f-c132-4f53-a1ce-5fa8c89129a6" name="$.rule is R5">
+              <con:configuration>
+                <path>$.rule</path>
+                <content>R5</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+    </con:testCase>
+    <con:testCase id="2972f4af-6f1c-405a-9d73-37f07c1ded54" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="DT7 GPA 3.00 plus + 3 to 12 credits" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="restrequest" name="POST DT7" id="76199225-9206-4f8e-93a3-4dc49d903ca3">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST DT7" id="4225ccb8-a704-48fd-a9f1-809967f26fa1" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20250007","semester":"T${=System.nanoTime()}","gpa":3.50,"creditHours":9}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="2166333c-020f-4c11-9fa3-ba16f40014b5" name="HTTP status is 201">
+              <con:configuration>
+                <codes>201</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="4bb58bda-a590-402e-933f-18c6397a5fb2" name="$.status is APPROVED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>APPROVED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+    </con:testCase>
+    <con:testCase id="7139669c-136a-4a6c-8283-2ae35b6cbce4" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="DT8 GPA 3.00 plus + 13 to 18 credits" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="restrequest" name="POST DT8" id="4fe9d39a-0c3c-4b18-a0be-38f885a7dfbd">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST DT8" id="10a9f920-f6c0-49f4-a108-75ac723b9a77" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20250008","semester":"T${=System.nanoTime()}","gpa":3.50,"creditHours":15}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="49e192d4-8310-4234-869c-cb2b73f29f8e" name="HTTP status is 201">
+              <con:configuration>
+                <codes>201</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="bc5fcb3f-cf29-47d8-a0bd-2f5aadc5532b" name="$.status is APPROVED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>APPROVED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+    </con:testCase>
+    <con:testCase id="28f4aa69-10e0-4edb-bb89-a821daf0a3a9" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="DT9 GPA 3.00 plus + 19 to 21 credits" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="restrequest" name="POST DT9" id="7b31cbb7-00e5-4151-be2c-ce85b02a319e">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST DT9" id="4a84e21f-3014-48dc-bfcf-39970c11e4fb" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20250009","semester":"T${=System.nanoTime()}","gpa":3.50,"creditHours":20}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="a34352b3-6cc9-4c77-a371-37e785b8a7c2" name="HTTP status is 201">
+              <con:configuration>
+                <codes>201</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="131c938c-ba04-4aa6-b31b-3cb3d4fe5576" name="$.status is APPROVED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>APPROVED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+    </con:testCase>
+    <con:properties/>
+  </con:testSuite>
+  <con:testSuite id="42c3ddca-2d77-4712-96b7-070a8a075dfc" name="05 Enrollment Flow">
+    <con:settings/>
+    <con:runType>SEQUENTIAL</con:runType>
+    <con:testCase id="b550ade7-f6e4-40ca-b167-e5ae88b4ee94" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="Create, read, block duplicate, cancel" searchProperties="true">
+      <con:settings/>
+      <con:testStep type="groovy" name="Make unique semester" id="e2bbad75-17a8-44b8-bca9-be82f2ebbcb1">
+        <con:settings/>
+        <con:config>
+          <script>// Make a semester name that is new on every run, so rule R6 (no duplicates) does not block us
+testRunner.testCase.setPropertyValue("semester", "FALL2026-" + System.currentTimeMillis())</script>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="restrequest" name="POST new enrollment" id="985ea3a9-83f3-4b93-a397-f87d7321fd54">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST new enrollment" id="ddfad51a-ce56-43e0-8800-8f6f4fbcebd1" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20259999","semester":"${#TestCase#semester}","gpa":3.2,"creditHours":18}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="e90870d7-2c4f-4d03-910a-2f11d561e97b" name="HTTP status is 201">
+              <con:configuration>
+                <codes>201</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="b2da8ba0-c792-4f11-bc12-5a4e1fb35607" name="$.status is APPROVED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>APPROVED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="groovy" name="Save new id" id="a5b5d260-843e-432f-8274-6a0c702de773">
+        <con:settings/>
+        <con:config>
+          <script>// Read the id from the POST response and save it as a TestCase property
+def response = context.expand('${POST new enrollment#Response}')
+def json = new groovy.json.JsonSlurper().parseText(response)
+testRunner.testCase.setPropertyValue("enrollmentId", json.id.toString())
+log.info "New enrollment id is ${json.id}"</script>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="restrequest" name="GET it back by id" id="9ddac8bd-b488-40f9-b97e-938db7529e32">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments/{id}" methodName="GET by id" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="GET it back by id" id="e5ad274f-8e6b-4eb2-b73b-564766ace637" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request/>
+            <con:assertion type="Valid HTTP Status Codes" id="27ab7912-82c4-4f7b-9eaf-6080f2fc1baf" name="HTTP status is 200">
+              <con:configuration>
+                <codes>200</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="0d412b67-0ce0-45d8-a4b8-8f47f1e2b527" name="$.studentId is 20259999">
+              <con:configuration>
+                <path>$.studentId</path>
+                <content>20259999</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="GroovyScriptAssertion" id="8666ad25-6239-4da2-9446-52e8d0e06236" name="Same id we created">
+              <con:configuration>
+                <scriptText>// The record we got back must be the one we just created
+def json = new groovy.json.JsonSlurper().parseText(messageExchange.responseContent)
+def savedId = context.expand('${#TestCase#enrollmentId}') as int
+assert json.id == savedId : "Expected id ${savedId} but got ${json.id}"</scriptText>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters>
+              <entry key="id" value="${#TestCase#enrollmentId}" xmlns="http://eviware.com/soapui/config"/>
+            </con:parameters>
+            <con:parameterOrder>
+              <con:entry>id</con:entry>
+            </con:parameterOrder>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="restrequest" name="POST same again (duplicate)" id="f4276277-e746-4663-b8b1-6f8c104cd6a0">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments" methodName="POST enrollment" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="POST same again (duplicate)" id="a3706464-f8e8-4abd-9caa-0e9402d5a8eb" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request>{"studentId":"20259999","semester":"${#TestCase#semester}","gpa":3.2,"creditHours":18}</con:request>
+            <con:assertion type="Valid HTTP Status Codes" id="df8a9fba-f594-4a11-b46a-b0e90ad9bcad" name="HTTP status is 409">
+              <con:configuration>
+                <codes>409</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="cb9a1226-a004-4e14-992b-bf40993e7955" name="$.status is CONFLICT">
+              <con:configuration>
+                <path>$.status</path>
+                <content>CONFLICT</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters/>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="restrequest" name="DELETE it" id="73542a75-a661-454e-8bbe-b0179bf0bed8">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments/{id}" methodName="DELETE by id" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="DELETE it" id="948bf1ac-b6af-4d46-9f5e-6284d8cdee5d" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request/>
+            <con:assertion type="Valid HTTP Status Codes" id="23244892-fa41-4435-8616-2be9f43de06c" name="HTTP status is 200">
+              <con:configuration>
+                <codes>200</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:assertion type="JsonPath Match" id="f822f2dc-9b6e-46e3-a732-e338de647716" name="$.status is CANCELLED">
+              <con:configuration>
+                <path>$.status</path>
+                <content>CANCELLED</content>
+                <allowWildcards>false</allowWildcards>
+                <ignoreNamspaceDifferences>false</ignoreNamspaceDifferences>
+                <ignoreComments>false</ignoreComments>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters>
+              <entry key="id" value="${#TestCase#enrollmentId}" xmlns="http://eviware.com/soapui/config"/>
+            </con:parameters>
+            <con:parameterOrder>
+              <con:entry>id</con:entry>
+            </con:parameterOrder>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="restrequest" name="GET after delete is 404" id="52f9e064-39c5-4860-8b94-fabc9a51320d">
+        <con:settings/>
+        <con:config service="Campus Enrollment API" resourcePath="/api/enrollments/{id}" methodName="GET by id" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="GET after delete is 404" id="652909eb-b6a6-4ab7-a8fd-0fccf1dde63f" mediaType="application/json" postQueryString="false">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>${#Project#baseUrl}</con:endpoint>
+            <con:request/>
+            <con:assertion type="Valid HTTP Status Codes" id="6eaee013-7451-45d4-974c-d72a5bad20d2" name="HTTP status is 404">
+              <con:configuration>
+                <codes>404</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:jmsPropertyConfig/>
+            <con:parameters>
+              <entry key="id" value="${#TestCase#enrollmentId}" xmlns="http://eviware.com/soapui/config"/>
+            </con:parameters>
+            <con:parameterOrder>
+              <con:entry>id</con:entry>
+            </con:parameterOrder>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties>
+        <con:property>
+          <con:name>semester</con:name>
+          <con:value/>
+        </con:property>
+        <con:property>
+          <con:name>enrollmentId</con:name>
+          <con:value/>
+        </con:property>
+      </con:properties>
+    </con:testCase>
+    <con:properties/>
+  </con:testSuite>
+  <con:properties>
+    <con:property>
+      <con:name>baseUrl</con:name>
+      <con:value>http://localhost:8080</con:value>
+    </con:property>
+  </con:properties>
+  <con:wssContainer/>
+  <con:oAuth2ProfileContainer/>
+  <con:oAuth1ProfileContainer/>
+<con:sensitiveInformation/></con:soapui-project>

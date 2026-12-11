@@ -1,0 +1,18 @@
+label,studentId,gpa,creditHours,expectedStatus,expectedResult
+EP01 credits valid low band (3 to 12),20230001,3.20,9,201,APPROVED
+EP02 credits valid normal band (13 to 18),20230002,3.20,15,201,APPROVED
+EP03 credits valid overload band (19 to 21),20230003,3.20,20,201,APPROVED
+EP04 credits invalid below 3,20230004,3.20,1,400,ERROR
+EP05 credits invalid above 21,20230005,3.20,25,400,ERROR
+EP06 credits invalid not whole number,20230006,3.20,12.5,400,ERROR
+EP07 credits invalid text,20230007,3.20,"abc",400,ERROR
+EP08 gpa probation band (0.00 to 1.99),20230008,1.50,9,201,APPROVED
+EP09 gpa good band (2.00 to 2.99),20230009,2.50,15,201,APPROVED
+EP10 gpa honors band (3.00 to 3.49),20230010,3.25,15,201,APPROVED
+EP11 gpa merit band (3.50 to 4.00),20230011,3.80,15,201,APPROVED
+EP12 gpa invalid negative,20230012,-1.00,12,400,ERROR
+EP13 gpa invalid above 4.00,20230013,4.50,12,400,ERROR
+EP14 gpa invalid text,20230014,"A+",12,400,ERROR
+EP15 studentId invalid 7 digits,2023015,3.20,12,400,ERROR
+EP16 studentId invalid 9 digits,202300160,3.20,12,400,ERROR
+EP17 studentId invalid letters,ABCDEFGH,3.20,12,400,ERROR
